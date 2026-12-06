@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex" />
+    <title>VOID. — Redirecting</title>
+    <script>
+      // GitHub Pages serves this file for unknown paths. Save the requested
+      // URL, return to the app entry point, and restore it before React Router
+      // initialises so deep links and refresh continue to work.
+      ;(function () {
+        try {
+          if (window.location.pathname !== '/') {
+            window.sessionStorage.setItem('void:redirect', window.location.href)
+          }
+        } catch (_) {}
+        window.location.replace('/')
+      })()
+    </script>
+  </head>
+  <body>
+    <noscript>
+      <p>This site requires JavaScript. Return to the <a href="/">homepage</a>.</p>
+    </noscript>
+  </body>
+</html>
