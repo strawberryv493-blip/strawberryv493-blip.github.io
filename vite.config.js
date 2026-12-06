@@ -4,8 +4,8 @@ import react from '@vitejs/plugin-react'
 export default defineConfig({
   // blur3d.github.io is a GitHub Pages user site, so it is served from '/'.
   // If this were a project site (e.g. /portfolio/), this value would need to match.
-  base: '/',
-  plugins: [react()],
+  base: '/blur3d.github.io/',
+ plugins: [react()],
   server: {
     host: '127.0.0.1',
     port: 5173,
