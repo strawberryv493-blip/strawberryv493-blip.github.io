@@ -1,4 +1,2 @@
-onlyBuiltDependencies:
-  - esbuild
-
-verifyDepsBeforeRun: false
+allowBuilds:
+  esbuild: true
